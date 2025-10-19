@@ -1,0 +1,1 @@
+# Bayesian-Model-Assessment-Spatial-CAR-and-Predictive-Validation
